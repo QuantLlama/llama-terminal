@@ -124,7 +124,7 @@
   "dependencies": {
     "bytenode": "^1.5.7",
     "monaco-editor": "^0.44.0",
-    "tar": "^7.5.22",
+    "tar": "^8.0.2",
     "tree-kill": "^1.2.2",
     "wait-on": "^9.0.4"
   }
